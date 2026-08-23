@@ -1,0 +1,18 @@
+{
+  "name": "artist-studio-exchange-backend",
+  "version": "1.0.0",
+  "description": "Backend for Artist Studio Exchange \u2014 listings + Stripe £2 listing-fee payments",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "stripe": "^16.12.0"
+  }
+}
